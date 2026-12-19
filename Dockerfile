@@ -4,7 +4,7 @@
 # `wrangler dev --local`; D1 is a SQLite file under /data, so keep that
 # directory on a volume. The source has only placeholders; the entrypoint fills
 # them in from the container environment with tools/render.mjs.
-FROM node:26.15.0-trixie-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818
+FROM node:26.15.1-trixie-slim@sha256:93330489917cc57bb5e8a42bed374e39b892d93bb7b8389b61e2a139f434016c
 
 ENV NODE_ENV=production \
     WRANGLER_SEND_METRICS=false \
